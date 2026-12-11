@@ -1,0 +1,8 @@
+services:
+  web-monitoring:
+    build: .
+    ports:
+      - "8080:8000"
+    environment:
+      CORS_ORIGINS: "http://localhost:8080,http://127.0.0.1:8080"
+    restart: unless-stopped

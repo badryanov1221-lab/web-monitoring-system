@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мониторинг веб-приложений</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div><p class="eyebrow">Система наблюдения</p><h1>Мониторинг ресурсов</h1></div>
+      <button id="refreshBtn" type="button">Обновить</button>
+    </header>
+
+    <section class="metrics" aria-label="Метрики сервера">
+      <article class="metric"><span>CPU</span><strong id="cpu">—</strong></article>
+      <article class="metric"><span>Память</span><strong id="memory">—</strong></article>
+      <article class="metric"><span>Использовано RAM</span><strong id="ram">—</strong></article>
+    </section>
+
+    <section class="panel">
+      <div class="panel-title"><div><p class="eyebrow">Контроль доступности</p><h2>Веб-сайты</h2></div></div>
+      <form id="targetForm" class="target-form">
+        <label>Название<input id="targetName" name="name" maxlength="100" required placeholder="Например: мой сайт"></label>
+        <label>URL<input id="targetUrl" name="url" type="url" maxlength="2048" required placeholder="https://example.com"></label>
+        <button type="submit">Добавить</button>
+      </form>
+      <p id="message" class="message" role="alert"></p>
+      <div id="targets" class="targets"></div>
+    </section>
+  </main>
+  <script src="/js/script.js"></script>
+</body>
+</html>

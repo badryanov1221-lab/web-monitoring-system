@@ -1,0 +1,16 @@
+{
+  "name": "web-moritoring",
+  "version": "1.0.0",
+  "description": "Учебный проект для наблюдения за доступностью веб-сайтов и базовыми системными метриками сервера. Реализованы frontend и backend, контейнеризация Docker и набор тестов.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
